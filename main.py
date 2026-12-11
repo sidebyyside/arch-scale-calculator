@@ -1,22 +1,5 @@
 
 """
-====================================================
-       ARCHITECTURE SCALE CALCULATOR
-====================================================
-
-A technical drawing conversion tool.
-
-Features:
-- Multiple architectural scales
-- Metric unit conversion
-- Real-to-drawing conversion
-- Drawing-to-real conversion
-- Batch calculations
-- Measurement validation
-
-Version: 2.0
-Language: Python 3
-"""
 
 from dataclasses import dataclass
 from datetime import datetime
